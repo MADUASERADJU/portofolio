@@ -1,0 +1,22 @@
+#serv {
+    text-align: center;
+    align-items: center;
+    margin: 25px auto;
+    width: 80%;
+}
+
+ol {
+    background: gray;
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    border: 2px solid blue; 
+}
+
+ol li {
+    font-weight: bold;
+    margin-top: 0.4rem;
+}
+
+p #bod{
+    color:rgb(23, 20, 20);
+}

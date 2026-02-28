@@ -1,0 +1,13 @@
+#blg{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    padding: auto;
+    margin-bottom: 25px;
+}
+
+footer {
+    margin-top: 700px;
+}

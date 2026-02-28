@@ -1,0 +1,82 @@
+
+#bio {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    padding: auto;
+    
+}
+
+.accueil{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+}
+
+.accueil .gauche{
+    width: 40%;
+}
+
+.accueil .gauche h1{
+    color: rgb(10, 5, 74);   
+    text-shadow: 6px 1px 20px 3px black;
+}
+
+.accueil .gauche li{
+    text-transform: uppercase;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 0.9rem;
+    color:rgb(23, 20, 20);
+    font-weight: bold;
+}
+
+.accueil .gauche p{
+    font-size: 1.1rem;
+    color:rgb(23, 20, 20);
+    font-weight: bold;
+}
+
+.accueil .gauche a{
+    background: dimgray;  
+    color: rgb(10, 5, 74);
+    padding: 0.3rem 0.7rem;
+    border: solid 2px rgb(10, 5, 74);
+    border-radius: 7px;
+    text-decoration: 0;
+}
+
+.accueil .gauche a:hover{
+    color: white;
+    background: black;
+}
+
+
+.detail{
+    background: rgb(10, 5, 74);
+    width: 100%;
+    padding: 2rem;
+    color: beige;
+    text-align: center;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.detail p{
+    font-size: 1.1rem;
+    width: 90%;
+    margin: auto;
+}
+
+/* ANIMATIONS */
+@keyframes animation5 {
+    from{
+        transform : translateX(300px)
+    }
+}
+
+.accueil .droite img{
+    animation: animation5 3s linear ease-in;
+}

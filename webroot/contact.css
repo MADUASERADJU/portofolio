@@ -1,0 +1,82 @@
+
+#contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    padding: auto;
+    margin-bottom: 25px;
+}
+
+#contact h1{
+    color: rgb(10, 5, 74);   
+    text-shadow: 6px 1px 20px 3px black;
+}
+
+#contact #hero{
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.dispo{
+    display: flex;
+    margin-bottom: 10px;
+    width: 95%;
+    gap: 2rem;
+}
+
+.dispo .info{
+    background :rgba(0, 0, 0, 0.735);
+    border-radius: 10px;
+    width: 40%;
+    padding: 1rem;
+    gap: 5rem;
+    color: beige;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.dispo .info p{
+    font-weight: bold;
+}
+
+.dispo .formulaire{
+    background :rgba(0, 0, 0, 0.735);
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+.formulaire form input {
+    padding: 0.5rem;
+    width: 30%;
+    border-radius: 10px;
+    font-size: 1rem;
+    background :darkgray;
+}
+
+.formulaire form textarea {
+    padding: 1rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    background: darkgray;
+}
+
+.formulaire button{
+    padding: 0.5rem;
+    width: 50%;
+    border-radius: 10px;
+    font-size: 1rem;
+    background: rgb(10, 5, 74);
+    color: white;
+    cursor: pointer;
+}
+
+.formulaire button:hover{
+    background: white;
+    color: black;
+    transform: scale(1.2);
+    box-shadow: 6px 1px 20px 5px white;
+}
+
+
+

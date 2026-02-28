@@ -1,0 +1,37 @@
+
+#mg{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    padding: auto;
+    margin: 0 auto;
+    gap: 1rem;
+    background: gray;
+    padding: 25px;
+}
+
+#mg .com{
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    gap: 2rem;
+}
+
+#mg .com img{
+    border-radius: 10px;
+}
+
+#mg .com img:hover{
+    transform: scale(1.1);
+    border: 2px solid rgb(10, 5, 74);
+}
+
+@media screen and (max-width : 660px) {
+
+    #mg .com{
+    display: flex;
+    flex-direction: column;
+    }
+    
+}
