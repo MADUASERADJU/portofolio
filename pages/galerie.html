@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MS_Services</title>
     <link rel="stylesheet" href="./../webroot/style.css">
-    <link rel="shortcut icon" href="./assets/images/LOG/font-blanc.png">
+    <link rel="shortcut icon" href="./../assets/images/LOG/font-blanc.png">
     <link rel="stylesheet" href="./../webroot/galerie.css">
     <link rel="stylesheet" href="./../query/body.css">
+    <link rel="stylesheet" href="./../query/headerfooter.css">
 </head>
 <body>
    <header>
@@ -15,7 +16,7 @@
             <h2>MS Services</h2>
         </div>
         
-        <div class="navigation">
+        <div class="navigation" id="navLinks">
             <a href="./../index.html">Accueil</a>
             <a href="apropos.html">A propos</a>
             <a href="services.html">Services</a>
@@ -23,6 +24,7 @@
             <a href="blog.html">Blog</a>
             <a href="contact.html">Contact</a>
         </div>
+        <div class="menu-toggle" id="icons">☰</div>
     </header>
 
     <main>
@@ -35,6 +37,11 @@
                 <img src="./../assets/images/galerie/act.jpg" alt="" width="300px">
                 <img src="./../assets/images/galerie/ir.jpg" alt="" width="300px">
                 <img src="./../assets/images/galerie/ir2.jpg" alt="" width="300px">
+                <img src="./../assets/images/galerie/2/out1.jpg" id="out" alt="" width="300px" height="400px">
+                <img src="./../assets/images/galerie/2/formcons.jpg" alt="" width="300px">
+                <img src="./../assets/images/galerie/2/offok.jpg" alt="" width="300px">
+                <img src="./../assets/images/galerie/2/carOK.jpg" id="car" alt="" width="300px" height="200px">
+                <img src="./../assets/images/galerie/2/foretOK.jpg" alt="" width="300px">
             </div>
 
         </section>
@@ -43,17 +50,17 @@
          <footer id="pied">
             <div class="sociaux">
 
-                <a href="mailto:msservices@gmail.com">
-                    <img src="./../assets/images/sociaux/mail.png" alt="Email" width="35px" height="30px">
+                <a href="mailto:maduaseradju@gmail.com">
+                    <img src="./../assets/images/sociaux/mail.png" alt="Email" width="35px" height="30px" loading="lazy">
                 </a>
                 <a href="https://www.facebook.com/me/">
-                    <img src="./../assets/images/sociaux/faceb.png" alt="Facebook" width="30px" height="30px">
+                    <img src="./../assets/images/sociaux/faceb.png" alt="Facebook" width="30px" height="30px" loading="lazy">
                 </a>
                 <a href="tel:+243822443903">
-                    <img src="./../assets/images/sociaux/phon.png" alt="Téléphone" width="32px" height="35px">
+                    <img src="./../assets/images/sociaux/phon.png" alt="Téléphone" width="32px" height="35px" loading="lazy">
                 </a>
                 <a href="https://maps.app.goo.gl/Gd5qFePrrJTHR62P6">
-                    <img src="./../assets/images/sociaux/adres.png" alt="Adresse" width="30px" height="35px">
+                    <img src="./../assets/images/sociaux/adres.png" alt="Adresse" width="30px" height="35px" loading="lazy">
                 </a>
             </div>
 
@@ -70,3 +77,13 @@
     
 </body>
 </html>
+
+<Script>    
+const toggle = document.getElementById('icons');
+const navl = document.getElementById('navLinks');
+
+toggle.addEventListener("click", () => {
+
+    navl.classList.toggle("active");
+});
+</Script>

@@ -1,7 +1,8 @@
+ 
+const toggle = document.getElementById('icons');
+const navl = document.getElementById('navLinks');
 
-// const icons = document.getElementById('icons');
-// const navLinks = document.getElementById('navLinks');
+toggle.addEventListener("click", () => {
 
-// icons.addEventListener("click", () => {
-//     navLinks.classList.toggle("navigation");
-// });
+    navl.classList.toggle("active");
+});

@@ -156,6 +156,20 @@
 }
 
 /* ---------------------500----------------*/
+/* ---------------BLOG------------------ */
+.env h1{
+    font-size: 1.6rem;
+}
+
+.env p {
+    font-size: 0.9rem;
+}
+
+.env h3{
+    font-size: 1rem;
+}
+
+
 /* ---------------ACCUEIL---------------- */
 @media screen and (max-width : 500px) {
 
@@ -335,10 +349,36 @@
     .formulaire form input {
         width: 100%;
     }
+
+    .formulaire button{
+        width: 100%;
+        margin-top: -10px;
+    }
+
+    .formulaire button:hover{
+        transform: scale(0.8);
+    }
 }
 
 @media screen and (max-width : 350px) {
     
+    /* ---------------BLOG------------------ */
+.env h1{
+    font-size: 1.2rem;
+}
+
+.env p {
+    font-size: 0.8rem;
+}
+
+.env h3{
+    font-size: 0.8rem;
+}
+
+.env li {
+    font-size: 0.8rem;
+}
+
     /* ---------------ACCUEIL---------------- */
 
     .accueil .gauche h1{
@@ -508,7 +548,7 @@
 
     .formulaire button {
         font-size: 0.8rem;
-        width: 80%;
+        width: 100%;
     }
 
     /* ----------GALERIE----------- */
@@ -523,4 +563,13 @@
     header h2{
         font-size: 1.1rem;
     }
+
+    #mg .com #out{
+    height: 280px;
+    }
+
+    #mg .com #car{
+    height: 140px;
+    }
+
 }

@@ -6,8 +6,9 @@
     <title>MS_Services</title>
     <link rel="stylesheet" href="./../webroot/projet.css">
     <link rel="stylesheet" href="./../webroot/style.css">
-    <link rel="shortcut icon" href="./assets/images/LOG/font-blanc.png">
+    <link rel="shortcut icon" href="./../assets/images/LOG/font-blanc.png">
     <link rel="stylesheet" href="./../query/body.css">
+    <link rel="stylesheet" href="./../query/headerfooter.css">
 </head>
 <body>
     <header>
@@ -15,7 +16,7 @@
             <h2>MS Services</h2>
         </div>
         
-        <div class="navigation">
+        <div class="navigation" id="navLinks">
             <a href="./../index.html">Accueil</a>
             <a href="apropos.html">A propos</a>
             <a href="services.html">Services</a>
@@ -23,6 +24,7 @@
             <a href="blog.html">Blog</a>
             <a href="contact.html">Contact</a>
         </div>
+        <div class="menu-toggle" id="icons">☰</div>
     </header>
 
     <main>
@@ -100,7 +102,7 @@
         <footer id="pied">
             <div class="sociaux">
 
-                <a href="mailto:msservices@gmail.com">
+                <a href="mailto:maduaseradju@gmail.com">
                     <img src="./../assets/images/sociaux/mail.png" alt="Email" width="35px" height="30px">
                 </a>
                 <a href="https://www.facebook.com/me/">
@@ -127,3 +129,13 @@
     
 </body>
 </html>
+
+<Script>    
+const toggle = document.getElementById('icons');
+const navl = document.getElementById('navLinks');
+
+toggle.addEventListener("click", () => {
+
+    navl.classList.toggle("active");
+});
+</Script>

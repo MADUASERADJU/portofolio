@@ -6,8 +6,9 @@
     <title>MS_Services</title>
     <link rel="stylesheet" href="./../webroot/contact.css">
     <link rel="stylesheet" href="./../webroot/style.css">
-    <link rel="shortcut icon" href="./assets/images/LOG/font-blanc.png">
+    <link rel="shortcut icon" href="./../assets/images/LOG/font-blanc.png">
     <link rel="stylesheet" href="./../query/body.css">
+    <link rel="stylesheet" href="./../query/headerfooter.css">
 </head>
 <body>
     <header>
@@ -15,7 +16,7 @@
             <h2>MS Services</h2>
         </div>
         
-        <div class="navigation">
+        <div class="navigation" id="navLinks">
             <a href="./../index.html">Accueil</a>
             <a href="apropos.html">A propos</a>
             <a href="services.html">Services</a>
@@ -23,6 +24,7 @@
             <a href="blog.html">Blog</a>
             <a href="contact.html">Contact</a>
         </div>
+        <div class="menu-toggle" id="icons">☰</div>
     </header>
 
     <main>
@@ -63,14 +65,22 @@
                 </div>
 
                 <div class="formulaire">
-                    <form action="" id="cont">
-                        <input type="text" placeholder="Ecrivez votre nom">
-                        <input type="email" name="" placeholder="Ecrivez votre mail">
-                        <input type="text" placeholder="Sujet du message">
+                    <form name="cont" method="POST" data-netlify="true" id="cont">
+                        <input type="hidden" name="form-name" value="cont">
+                        <p hidden><label>Ne pas remplir: <input name="bot-field"></label></p>
+                        <input type="text" id="name" name="name" placeholder="Ecrivez votre nom" required>
+                        <small class="error"></small>
+                        <input type="email" id="email" name="email" placeholder="Ecrivez votre mail" required>
+                        <small class="error"></small>
+                        <input type="text" id="sujet" name="sujet" placeholder="Sujet du message" required>
+                        <small class="error"></small>
                         <br><br>
-                        <textarea name="" id="" placeholder="Ecrivez-votre message" cols="90" rows="10" style="resize: none;"></textarea>
+                        <textarea id="message" name="message" placeholder="Ecrivez-votre message" cols="90" rows="10" style="resize: none;" required></textarea>
+                        <small class="error"></small>
+                        <button type="submit">Envoyer</button><br>
+
+                        <p id="successMessage" style="display: none; background-color: green; color: white; border-radius: 10px; font-weight: bold; padding: 10px; margin-top: 10px;"></p>
                     </form><br>
-                    <button>Envoyer</button>
                
                 </div>
             </div>
@@ -80,7 +90,7 @@
         <footer id="pied">
             <div class="sociaux">
 
-                <a href="mailto:msservices@gmail.com">
+                <a href="mailto:maduaseradju@gmail.com">
                     <img src="./../assets/images/sociaux/mail.png" alt="Email" width="35px" height="30px">
                 </a>
                 <a href="https://www.facebook.com/me/">
@@ -104,5 +114,18 @@
 
     </main>
     
+    <script src="./../js/contact.js"></script>
 </body>
 </html>
+
+<Script>    
+const toggle = document.getElementById('icons');
+const navl = document.getElementById('navLinks');
+
+toggle.addEventListener("click", () => {
+
+    navl.classList.toggle("active");
+});
+</Script>
+
+

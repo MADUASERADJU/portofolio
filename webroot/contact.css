@@ -69,12 +69,13 @@
     background: rgb(10, 5, 74);
     color: white;
     cursor: pointer;
+    margin-top: 20px;
 }
 
 .formulaire button:hover{
     background: white;
     color: black;
-    transform: scale(1.2);
+    transform: scale(1);
     box-shadow: 6px 1px 20px 5px white;
 }
 

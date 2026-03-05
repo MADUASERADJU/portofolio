@@ -4,20 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MS_Services</title>
+    <!--Referencements sur les moteurs de recherche-->
+    <meta name="author" content="Madua_Seradju">
+    <meta name="description" content="Ceci est un site présentant la structure technologique MS_Services">
+    <meta name="keywords" content="technologie, informatique, projets web, développement, conseils">
+    <!-- End referencement-->
     <link rel="stylesheet" href="./webroot/style.css">
     <link rel="stylesheet" href="./webroot/accueil.css">
     <link rel="shortcut icon" href="./assets/images/LOG/font-blanc.png">
     <link rel="stylesheet" href="./query/body.css">
     <link rel="stylesheet" href="./query/headerfooter.css">
-    <script src="./js/script.js"></script>
 </head>
 <body>
     <header>
         <div class="Services">
             <h2>MS Services</h2>
         </div>              
-        <div class="navigation" id="navLinks">
-            
+        <div class="navigation" id="navLinks">           
             <a href="index.html">Accueil</a>
             <a href="./pages/apropos.html">A propos</a>
             <a href="./pages/services.html">Services</a>
@@ -26,7 +29,6 @@
             <a href="./pages/contact.html">Contact</a>
         </div>
         <div class="menu-toggle" id="icons">☰</div>
-        <!-- <div class="menu-toggle" onclick="toggleMenu()" id="icons">☰</div> -->
     </header>
 
     <main>
@@ -50,7 +52,7 @@
                 </div>
 
                 <div class="droite">
-                    <img src="./assets/images/LOG/serv noir ok.png" alt="" width="300px">
+                    <img src="./assets/images/LOG/serv noir ok.png" alt="" width="300px" loading="lazy">
                 </div>
             </div>
 
@@ -76,17 +78,17 @@
         <footer id="pied">
             <div class="sociaux">
 
-                <a href="mailto:msservices@gmail.com">
-                    <img src="./assets/images/sociaux/mail.png" alt="Email" width="35px" height="30px">
+                <a href="mailto:maduaseradju@gmail.com">
+                    <img src="./assets/images/sociaux/mail.png" alt="Email" width="35px" height="30px" loading="lazy">
                 </a>
                 <a href="https://www.facebook.com/me/">
-                    <img src="./assets/images/sociaux/faceb.png" alt="Facebook" width="30px" height="30px">
+                    <img src="./assets/images/sociaux/faceb.png" alt="Facebook" width="30px" height="30px" loading="lazy">
                 </a>
                 <a href="tel:+243822443903">
-                    <img src="./assets/images/sociaux/phon.png" alt="Téléphone" width="32px" height="35px">
+                    <img src="./assets/images/sociaux/phon.png" alt="Téléphone" width="32px" height="35px" loading="lazy">
                 </a>
                 <a href="https://maps.app.goo.gl/Gd5qFePrrJTHR62P6">
-                    <img src="./assets/images/sociaux/adres.png" alt="Adresse" width="30px" height="35px">
+                    <img src="./assets/images/sociaux/adres.png" alt="Adresse" width="30px" height="35px" loading="lazy">
                 </a>
             </div>
 
@@ -102,13 +104,22 @@
     </main>
     
 </body>
+
 </html>
 
 <Script>    
+// On sélectionne le bouton menu (☰)
 const toggle = document.getElementById('icons');
+
+// On sélectionne la liste des liens
 const navl = document.getElementById('navLinks');
 
-icons.addEventListener("click", () => {
-    navl.classList.toggle("navigation");
+// On écoute le clic sur le bouton menu
+toggle.addEventListener("click", () => {
+
+    // toggle() ajoute la classe "active" si elle n'existe pas
+    // et la retire si elle existe déjà
+    // Donc ça permet d'ouvrir ET fermer le menu
+    navl.classList.toggle("active");
 });
 </Script>
