@@ -1,87 +1,232 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MS_Services</title>
-    <link rel="stylesheet" href="./../webroot/services.css">
-    <link rel="stylesheet" href="./../webroot/style.css">
-    <link rel="stylesheet" href="./../query/body.css">
-    <link rel="stylesheet" href="./../query/headerfooter.css">
-    <link rel="shortcut icon" href="./../assets/images/LOG/font-blanc.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MS_Services - Nos Services</title>
+  <link rel="stylesheet" href="./../webroot/services.css">
+  <link rel="stylesheet" href="./../webroot/style.css">
+  <link rel="stylesheet" href="./../webroot/ser.css">
+  <link rel="shortcut icon" href="./../assets/images/LOG/font-blanc.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
-    <header>
-        <div class="Services">
-            <h2>MS Services</h2>
-        </div>
-        
-        <div class="navigation" id="navLinks">
-            <a href="./../index.html">Accueil</a>
-            <a href="apropos.html">A propos</a>
-            <a href="services.html">Services</a>
-            <a href="projet.html">Projets</a>
-            <a href="blog.html">Blog</a>
-            <a href="contact.html">Contact</a>
-        </div>
-        <div class="menu-toggle" id="icons">☰</div>
-    </header>
 
-    <main>
+  <!-- NAVBAR -->
+<header>
+  <div class="logo"><img src="./../assets/images/LOG/serv noir ok.png" alt="" width="90px" height="70px"></div>
+  
+  <div class="menu-toggle" id="menu-toggle">☰</div>
+  <nav id="nav">
+    <a href="./../index.html">Accueil</a>
+    <a href="">Services</a>
+    <a href="./apropos.html">À propos</a>
+    <a href="./contact.html">Contact</a>
+  </nav>
+  <a class="btn" href="./../index.html#contact" style="color: white; text-decoration: 0;">Demander un service</a>
+</header>
 
-        <section id="serv">
-            <h1>Nos Services</h1><br>
-            <p id="bod">MS Services intervient dans plusieurs domaines dont nous accompagnons les particuliers,
-                PME, organisations, institutions... <br>
-                Dans leur transformation numérique grace à des solutions technologiques innovantes et
-                performantes.
-                Dans le soucis de mettre la technologie au service de votre croissance, nous vous proposons
-                des prestations fiables, adaptées et orientées vers les résultats                
-            </p><br>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Nos Services <br>
+    <p style="font-weight: initial;">Ce que nous faisons pour vous</p>
 
-            <h4>Nos Domaines d'Expertise :</h4><br>
-            <ol>
-                <li>🌐 Développement d'application Web</li>
-                <li>💻 Maintenance et réparation d'ordinateurs</li>
-                <li>🖥 Installation de systèmes et logiciels</li>
-                <li>🎨 Conception graphique & supports visuels</li>
-                <li>📽️Communication et Rélations Publiques</li>
-                <li>👨‍💻 Assistance informatique</li>
-                <li>👨‍🏫Formations</li>
-            </ol>
-
-        </section>
-
-
-
-        <footer id="pied">
-            <div class="sociaux">
-
-                <a href="mailto:maduaseradju@gmail.com">
-                    <img src="./../assets/images/sociaux/mail.png" alt="Email" width="35px" height="30px">
-                </a>
-                <a href="https://www.facebook.com/me/">
-                    <img src="./../assets/images/sociaux/faceb.png" alt="Facebook" width="30px" height="30px">
-                </a>
-                <a href="tel:+243822443903">
-                    <img src="./../assets/images/sociaux/phon.png" alt="Téléphone" width="32px" height="35px">
-                </a>
-                <a href="https://maps.app.goo.gl/Gd5qFePrrJTHR62P6">
-                    <img src="./../assets/images/sociaux/adres.png" alt="Adresse" width="30px" height="35px">
-                </a>
-            </div>
-
-            <div class="copi">
-                <hr>
-                <p>© 2026 MS Services. Tous droits réservés.</p> 
-
-            </div>
-
-        </footer>
-
-    </main>
+    <hr style="width: 50px; margin: 1px auto; background: blue; margin-bottom: 15px;">
+    </h1>
     
-</body>
-</html>
+    <p>Découvrez l'ensemble de nos services professionnels <br>
+  conçus pour simplifier votre quotidien</p>
+  </div>
+</section>
+
+<!-- SERVICES DETAILLÉS -->
+<section class="services">
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="service-icon">
+        <i class="fas fa-code"></i>
+      </div>
+
+      <h3>Développement Web</h3><br>
+      <p>Création de sites modernes, rapides et adaptés à votre activité.</p>
+    </div>
+
+    <div class="card">
+      <div class="service-icon">
+        <i class="fas fa-cogs"></i>
+      </div>
+
+      <h3>Maintenance</h3><br>
+      <p>Réparation, optimisation et sécurité de vos systèmes et sites.</p>
+    </div>
+
+    <div class="card">
+      <div class="service-icon">
+        <i class="fas fa-pen-nib"></i>
+      </div>
+      
+      <h3>Design Graphique</h3><br>
+      <p>Logos, affiches, visuels professionnels pour votre marque.</p>
+    </div>
+
+    <div class="card">
+      <div class="service-icon">
+        <i class="fas fa-bullhorn"></i>
+      </div>
+
+      <h3>Communication & RP</h3><br>
+      <p>Stratégies pour améliorer votre visibilité et image publique.</p>
+    </div>
+
+    <div class="card">
+      <div class="service-icon">
+        <i class="fas fa-headset"></i>
+      </div>
+
+      <h3>Assistance Informatique</h3><br>
+      <p>Aide technique rapide pour tous vos problèmes informatiques.</p>
+    </div>
+
+    <!-- <div class="card">
+      <div class="service-icon">
+        <i class="fas fa-file-alt"></i>
+      </div>
+
+      <h3>Secrétariat Public</h3><br>
+      <p>Rédaction, impression et gestion de documents administratifs.</p>
+    </div>
+
+    <div class="card">
+      <div class="service-icon">
+        <i class="fas fa-copy"></i>
+      </div>
+
+      <h3>Papeterie</h3><br>
+      <p>Fourniture et impression de documents professionnels.</p>
+    </div> -->
+
+    <div class="card">
+      <div class="service-icon">
+        <i class="fas fa-graduation-cap"></i>
+      </div>
+
+      <h3>Formations</h3><br>
+      <p>Apprentissage pratique en informatique et outils numériques.</p>
+    </div>
+  </div>
+
+</section>
+<hr>
+
+
+<footer class="footer">
+
+  <div class="footer-top">
+    <div class="footer-container">
+
+      <!-- LOGO + TEXTE -->
+      <div class="footer-box">
+        <h2 class="logo">MS <span>Services</span></h2>
+        <p>
+          MS Services est une structure spécialisée dans les solutions technologiques innovantes.
+          Nous transformons vos idées en solutions digitales puissantes et efficaces.
+        </p>
+
+        <div class="footer-features">
+          <div><i class="fas fa-code"></i><span>Innovation</span></div>
+          <div><i class="fas fa-shield-alt"></i><span>Sécurité</span></div>
+          <div><i class="fas fa-rocket"></i><span>Performance</span></div>
+          <div><i class="fas fa-headset"></i><span>Support</span></div>
+        </div>
+      </div>
+
+      <!-- LIENS -->
+      <div class="footer-box">
+        <h3>Liens rapides</h3>
+        <ul>
+          <li><a href="#">Accueil</a></li>         
+          <li><a href="./services.html">Services</a></li>
+          <li><a href="./apropos.html">À propos</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- SERVICES -->
+      <div class="footer-box">
+        <h3>Nos Services</h3>
+        <ul>
+          <li>Développement Web</li>
+          <li>Maintenance</li>
+          <li>Communication et Rélations publiques</li>
+          <li>Design Graphique</li>
+          <li>Assistance en Informatique</li>
+          <li>Conseil & Accompagnement</li>
+        </ul>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="footer-box">
+        <h3>Contactez-nous</h3>
+        <p><i class="fas fa-envelope"></i> maduaseradju@gmail.com</p>
+        <p><i class="fas fa-phone"></i> +243 822 443 903</p>
+        <p><i class="fas fa-map-marker-alt"></i> Goma, RDC</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SOCIAL + NEWSLETTER -->
+  <div class="footer-middle">
+    <div class="footer-container">
+
+      <!-- SOCIAL -->
+      <div class="social-box">
+        <h3>Suivez-nous</h3>
+
+        <div class="social-icons">
+          <a href="https://www.facebook.com/me/"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="www.linkedin.com/in/madua-seradju-a800063a5"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://x.com/m_madua"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+
+        <p>Restez connectés pour découvrir nos actualités et nouveautés.</p>
+      </div>
+
+      <!-- NEWSLETTER -->
+      <div class="newsletter-box">
+        <h3>Abonnez-vous à notre newsletter</h3>
+        <p>Recevez nos dernières nouvelles et offres exclusives.</p>
+
+        <div class="newsletter-form">
+          <input type="email" placeholder="Votre adresse e-mail">
+          <button>S'abonner</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="footer-bottom">
+    <p>© 2026 MS Services - Tous droits réservés</p>
+  </div>
+
+</footer>
+
 
 <script src="./../js/script.js"></script>
+
+<!-- JS ANIMATION -->
+ <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>

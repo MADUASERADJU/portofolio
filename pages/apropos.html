@@ -1,126 +1,213 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MS_Services</title>
-    <link rel="stylesheet" href="./../webroot/apropos.css">
-    <link rel="stylesheet" href="./../webroot/style.css">
-    <link rel="shortcut icon" href="./../assets/images/LOG/font-blanc.png">
-    <link rel="stylesheet" href="./../query/body.css">
-    <link rel="stylesheet" href="./../query/headerfooter.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MS_Services - À propos</title>
+  <link rel="stylesheet" href="./../webroot/propos.css">
+  <link rel="stylesheet" href="./../webroot/style.css">
+  <link rel="stylesheet" href="./../webroot/ser.css">
+  <link rel="shortcut icon" href="./../assets/images/LOG/font-blanc.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
-    <header>
-        <div class="Services">
-            <h2>MS Services</h2>
+
+  <!-- NAVBAR -->
+<header>
+  <div class="logo"><img src="./../assets/images/LOG/serv noir ok.png" alt="" width="90px" height="70px"></div>
+  
+  <div class="menu-toggle" id="menu-toggle">☰</div>
+  <nav id="nav">
+    <a href="./../index.html">Accueil</a>
+    <a href="./services.html">Services</a>
+    <a href="./apropos.html">À propos</a>
+    <a href="./contact.html">Contact</a>
+  </nav>
+  <a class="btn" href="./../index.html#contact" style="color: white; text-decoration: 0;">Demander un service</a>
+</header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Découvrez qui nous sommes 
+      <br>
+      <p style="font-weight: initial;">Votre partenaire idéal et de confiance pour résoudre vos problèmes de la technologie</p>
+    </h1>
+  </section>
+
+  <!-- HISTORIQUE -->
+  <section class="section">
+    <h2>Notre Historique</h2>
+    <p>
+      MS Services est né d'une passion pour l'informatique et le désir d'apporter des solutions technologiques accessibles à tous.
+      Au départ, il s'agissait d'une petite initiative visant à aider l'entourage et particuliers dans leurs besoins technologiques
+      et assistance informatique. Avec le temps, grâce à la confiance des clients et à un engagement constant vers la qualité,
+      MS Services a évolué pour intégrer des services plus avancés en maintenance informatique, conception graphique et solutions numériques modernes.
+      Notre croissance repose sur le professionnalisme, la rigueur et la volonté d'innover dans un environnement en constante évolution technologique.
+      Aujourd'hui, MS Services continue de se développer avec l'ambition de devenir une référence locale dans le domaine des services informatiques et technologiques.
+    </p>
+  </section>
+
+  <!-- MISSION -->
+  <section class="section card">
+    <h2>Notre Mission</h2>
+    <p>
+      Offrir des services informatiques performants tout en accompagnant nos clients dans leurs projets numériques et leur garantir un travail rapide, précis et professionnel.
+    </p>
+  </section>
+
+  <!-- VISION -->
+  <section class="section card">
+    <h2>Notre Vision</h2>
+    <p>
+      Devenir une référence locale dans le domaine des services numériques et technologiques, en proposant des solutions innovantes adaptées aux besoins actuels.
+    </p>
+  </section>
+
+  <!-- VALEURS -->
+  <section class="section">
+    <h2>Nos Valeurs</h2>
+    <ul class="values">
+      <li>Fiabilité</li>
+      <li>Rapidité</li>
+      <li>Professionnalisme</li>
+      <li>Innovation</li>
+    </ul>
+  </section>
+
+  <section class="section team">
+  <h2>Notre Équipe</h2>
+  <p>Une équipe passionnée et engagée pour vous offrir les meilleures solutions technologiques.</p>
+
+  <div class="team-container">
+
+    <div class="team-card">
+      <img class="avatar" src="./../assets/images/galerie/comBref.jpg" alt="">
+      <h3>CEO</h3>
+      <p>Fondateur & Développeur</p>
+    </div>
+
+    <div class="team-card">
+      <img class="avatar" src="./../assets/images/galerie/" alt="">
+      <h3>Designer UI</h3>
+      <p>Design & Expérience utilisateur</p>
+    </div>
+
+    <div class="team-card">
+      <img class="avatar" src="./../assets/images/galerie/IT.jpg" alt="" width="20px">
+      <h3>Technicien IT</h3>
+      <p>Maintenance & Support</p>
+    </div>
+
+  </div>
+</section><br>
+<hr>
+
+<footer class="footer">
+
+  <div class="footer-top">
+    <div class="footer-container">
+
+      <!-- LOGO + TEXTE -->
+      <div class="footer-box">
+        <h2 class="logo">MS <span>Services</span></h2>
+        <p>
+          MS Services est une structure spécialisée dans les solutions technologiques innovantes.
+          Nous transformons vos idées en solutions digitales puissantes et efficaces.
+        </p>
+
+        <div class="footer-features">
+          <div><i class="fas fa-code"></i><span>Innovation</span></div>
+          <div><i class="fas fa-shield-alt"></i><span>Sécurité</span></div>
+          <div><i class="fas fa-rocket"></i><span>Performance</span></div>
+          <div><i class="fas fa-headset"></i><span>Support</span></div>
         </div>
-        
-        <div class="navigation" id="navLinks">
-            <a href="./../index.html">Accueil</a>
-            <a href="apropos.html">A propos</a>
-            <a href="services.html">Services</a>
-            <a href="projet.html">Projets</a>
-            <a href="blog.html">Blog</a>
-            <a href="contact.html">Contact</a>
+      </div>
+
+      <!-- LIENS -->
+      <div class="footer-box">
+        <h3>Liens rapides</h3>
+        <ul>
+          <li><a href="./../index.html">Accueil</a></li>         
+          <li><a href="./services.html">Services</a></li>
+          <li><a href="./apropos.html">À propos</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- SERVICES -->
+      <div class="footer-box">
+        <h3>Nos Services</h3>
+        <ul>
+          <li>Développement Web</li>
+          <li>Maintenance</li>
+          <li>Communication et Rélations publiques</li>
+          <li>Design Graphique</li>
+          <li>Assistance en Informatique</li>
+          <li>Conseil & Accompagnement</li>
+        </ul>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="footer-box">
+        <h3>Contactez-nous</h3>
+        <p><i class="fas fa-envelope"></i> maduaseradju@gmail.com</p>
+        <p><i class="fas fa-phone"></i> +243 822 443 903</p>
+        <p><i class="fas fa-map-marker-alt"></i> Goma, RDC</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SOCIAL + NEWSLETTER -->
+  <div class="footer-middle">
+    <div class="footer-container">
+
+      <!-- SOCIAL -->
+      <div class="social-box">
+        <h3>Suivez-nous</h3>
+
+        <div class="social-icons">
+          <a href="https://www.facebook.com/me/"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="www.linkedin.com/in/madua-seradju-a800063a5"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://x.com/m_madua"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
         </div>
-        <div class="menu-toggle" id="icons">☰</div>
-    </header>
 
-    <main>
-        
-        <section id="nous">
-            <div class="apro">
-                <h1>Découvrez qui nous sommes</h1><br>
-                <p id="sec">Votre partenaire idéal et de confiance pour resoudre vos problèmes
-                    de la technologie</p>              
-            </div><br>
+        <p>Restez connectés pour découvrir nos actualités et nouveautés.</p>
+      </div>
 
-            <div class="description">
-                <h2>Notre Historique</h2>
-                <p>MS Services est né d'une passion pour l'informatique et le désir d'apporter
-                des solutions technologiques accessibles à tous. Au départ, il s'agissait d'une 
-                petite initiative visant à aider l'entourage et particuliers dans leurs besoins
-                technologiques et assistance informatique.
-                Avec le temps, grâce à la confiance des clients et à un engagement constant vers
-                la qualité, MS Services a évolué pour intégrer des services plus avancés en
-                maintenance informatique, conception graphique et solutions numériques modernes.
-                Notre croissance repose sur le professionnalisme, la rigueur et la volonté
-                d'innover dans un environnement en constante évolution technologique.
-                Aujourd'hui, MS Services continue de se développer avec l'ambition de devenir
-                une référence locale dans le domaine des services informatiques et technologiques.               
-                </p>
-            </div>
+      <!-- NEWSLETTER -->
+      <div class="newsletter-box">
+        <h3>Abonnez-vous à notre newsletter</h3>
+        <p>Recevez nos dernières nouvelles et offres exclusives.</p>
 
-            <div class="detail">
-                <div class="missions">
-                    <h3>Notre Mission</h3>
-                    <p>Offrir des services informatiques performants tout en
-                    accompagnant nos clients dans leurs projets numériques et leur
-                    garantir un travail rapide, précis et professionnel
-                    </p>
-                </div>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Votre adresse e-mail">
+          <button>S'abonner</button>
+        </div>
+      </div>
 
-                <div class="vision">
-                    <h3>Notre Vision</h3>
-                    <p> Devenir une référence locale dans le domaine des services
-                        numériques et technologiques, en proposant des solutions innovantes adaptées
-                        aux besoins actuels.</p>
-                </div>
+    </div>
+  </div>
 
-                <div class="valeurs">
-                    <h3>Nos Valeurs</h3>
-                    <p>Professionnalisme, Rapidité, Innovation, Fiabilité, Satisfaction client</p>
+  <!-- BOTTOM -->
+  <div class="footer-bottom">
+    <p>© 2026 MS Services - Tous droits réservés</p>
+  </div>
 
-                </div>
-            </div><br>
+</footer>
 
-            <h2 id="ptt">Un projet en tête ?</h2><br>
-            <a href="./contact.html">Contactez nous maintenant</a>
-            
+  <script src="./../js/script.js"></script>
 
-        </section>
-
-
-
-
-
-        <footer id="pied">
-            <div class="sociaux">
-
-                <a href="mailto:maduaseradju@gmail.com">
-                    <img src="./../assets/images/sociaux/mail.png" alt="Email" width="35px" height="30px">
-                </a>
-                <a href="https://www.facebook.com/me/">
-                    <img src="./../assets/images/sociaux/faceb.png" alt="Facebook" width="30px" height="30px">
-                </a>
-                <a href="tel:+243822443903">
-                    <img src="./../assets/images/sociaux/phon.png" alt="Téléphone" width="32px" height="35px">
-                </a>
-                <a href="https://maps.app.goo.gl/Gd5qFePrrJTHR62P6">
-                    <img src="./../assets/images/sociaux/adres.png" alt="Adresse" width="30px" height="35px">
-                </a>
-            </div>
-
-            <div class="copi">
-                <hr>
-                <p>© 2026 MS Services. Tous droits réservés.</p> 
-
-            </div>
-
-        </footer>
-
-    </main>
-    
+<!-- JS ANIMATION -->
+ <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
 </body>
 </html>
-
-<Script>    
-const toggle = document.getElementById('icons');
-const navl = document.getElementById('navLinks');
-
-toggle.addEventListener("click", () => {
-
-    navl.classList.toggle("active");
-});
-</Script>

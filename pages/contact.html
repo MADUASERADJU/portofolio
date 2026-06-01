@@ -1,131 +1,245 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MS_Services</title>
+    <title>MS_Services - Contact</title>
     <link rel="stylesheet" href="./../webroot/contact.css">
     <link rel="stylesheet" href="./../webroot/style.css">
+    <link rel="stylesheet" href="./../webroot/ser.css">
     <link rel="shortcut icon" href="./../assets/images/LOG/font-blanc.png">
-    <link rel="stylesheet" href="./../query/body.css">
-    <link rel="stylesheet" href="./../query/headerfooter.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
-    <header>
-        <div class="Services">
-            <h2>MS Services</h2>
-        </div>
-        
-        <div class="navigation" id="navLinks">
-            <a href="./../index.html">Accueil</a>
-            <a href="apropos.html">A propos</a>
-            <a href="services.html">Services</a>
-            <a href="projet.html">Projets</a>
-            <a href="blog.html">Blog</a>
-            <a href="contact.html">Contact</a>
-        </div>
-        <div class="menu-toggle" id="icons">☰</div>
-    </header>
+    <!-- NAVBAR -->
+<header>
+  <div class="logo"><img src="./../assets/images/LOG/serv noir ok.png" alt="" width="90px" height="70px"></div>
+  
+  <div class="menu-toggle" id="menu-toggle">☰</div>
+  <nav id="nav">
+    <a href="./../index.html">Accueil</a>
+    <a href="./services.html">Services</a>
+    <a href="./apropos.html">À propos</a>
+    <a href="./contact.html">Contact</a>
+  </nav>
+  <a class="btn" href="./../index.html#contact" style="color: white; text-decoration: 0;">Demander un service</a>
+</header>
 
-    <main>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-texte">
+    <h1>CONTACTEZ-NOUS <br>
+    <p style="color: #b0b8d0;">Parlons de votre projet<p>
+    <hr style="width: 50px; margin: 1px auto; background: blue;">
+  </h1>
+  <p style="color: #b0b8d0;">Nous sommes à votre écoute pour répondre à toutes vos questions et besoins.</p>
+  </div>
+  
+</section>
 
-        <section id="contact"><br>
-            <h1>Contactez MS Services</h1><br>
-            <p id="hero">Nous sommes à votre écoute pour tous vos besoins informatiques,
-               maintenance et solutions numériques.<br> Parlons de votre projet dès aujourd’hui.
-            </p><br>
-            <div class="dispo">
-                <div class="info">
-                    <h2>Nos Informations</h2><br>
-                    <div class="adresse">
-                        <a href="https://maps.app.goo.gl/Gd5qFePrrJTHR62P6">
-                            <img src="./../assets/images/sociaux/adres.png" alt="Adresse" width="30px" height="35px">
-                        </a>
-                        <h3>Adresse</h3>  
-                        <p>3 paillote/ Eglise baraka/ Goma, Nord-kivu RDC</p>
-                    </div><hr>
+<!-- CONTACT -->
+<section class="section contact-wrapper">
 
-                    <div class="Phone">
-                        <a href="tel:+243822443903">
-                            <img src="./../assets/images/sociaux/phon.png" alt="Téléphone" width="32px" height="35px">
-                        </a>
-                        <h3>Téléphone</h3>  
-                        <p>+243 822443903</p>
-                    </div><hr>
-                    
+  <!-- LEFT -->
+  <div class="contact-left">
 
-                    <div class="mail">
-                        <a href="mailto:msservices@gmail.com">
-                            <img src="./../assets/images/sociaux/mail.png" alt="Email" width="33px">
-                        </a>
-                        <h3>Email</h3>  
-                        <p>msservices@gmail.com</p>                     
-                    </div>
+    <div class="card">
+      <h2>Nos coordonnées</h2>
 
-                </div>
+      <div class="info"><i class="fas fa-envelope"></i> maduaseradju@gmail.com</div>
+      <div class="info"><i class="fas fa-globe"></i> services-ms.netlify.app</div>
+      <div class="info"><i class="fas fa-phone"></i> +243 822 443 903</div>
+      <div class="info"><i class="fas fa-map-marker-alt"></i> Goma, RDC</div>
+      <div class="info"><i class="fas fa-clock"></i> Lun - Sam : 08h00 - 18h00</div>
+    </div>
 
-                <div class="formulaire">
-                    <form name="cont" method="POST" data-netlify="true" id="cont">
-                        <input type="hidden" name="form-name" value="cont">
-                        <p hidden><label>Ne pas remplir: <input name="bot-field"></label></p>
-                        <input type="text" id="name" name="name" placeholder="Ecrivez votre nom" required>
-                        <small class="error"></small>
-                        <input type="email" id="email" name="email" placeholder="Ecrivez votre mail" required>
-                        <small class="error"></small>
-                        <input type="text" id="sujet" name="sujet" placeholder="Sujet du message" required>
-                        <small class="error"></small>
-                        <br><br>
-                        <textarea id="message" name="message" placeholder="Ecrivez-votre message" cols="90" rows="10" style="resize: none;" required></textarea>
-                        <small class="error"></small>
-                        <button type="submit">ENVOYER</button><br>
+    <div class="card">
+      <h2>Discutons directement</h2>
+      <p>Écrivez-nous sur WhatsApp pour une réponse rapide.</p>
 
-                        <p id="successMessage" style="display: none; background-color: green; color: white; border-radius: 10px; font-weight: bold; padding: 10px; margin-top: 10px;"></p>
-                    </form><br>
-               
-                </div>
-            </div>
-              
-        </section>
+      <a href="https://wa.me/243822443903" target="_blank" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i> Écrire sur WhatsApp
+      </a>
+    </div>
 
-        <footer id="pied">
-            <div class="sociaux">
+  </div>
 
-                <a href="mailto:maduaseradju@gmail.com">
-                    <img src="./../assets/images/sociaux/mail.png" alt="Email" width="35px" height="30px">
-                </a>
-                <a href="https://www.facebook.com/me/">
-                    <img src="./../assets/images/sociaux/faceb.png" alt="Facebook" width="30px" height="30px">
-                </a>
-                <a href="tel:+243822443903">
-                    <img src="./../assets/images/sociaux/phon.png" alt="Téléphone" width="32px" height="35px">
-                </a>
-                <a href="https://maps.app.goo.gl/Gd5qFePrrJTHR62P6">
-                    <img src="./../assets/images/sociaux/adres.png" alt="Adresse" width="30px" height="35px">
-                </a>
-            </div>
+  <!-- RIGHT -->
+  <div class="card contact-form-box">
+    <h2>Envoyez-nous un message</h2>
 
-            <div class="copi">
-                <hr>
-                <p>© 2026 MS Services. Tous droits réservés.</p> 
+    <form name="cont" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="cont">
 
-            </div>
+  <input type="hidden" name="form-name" value="cont">
 
-        </footer>
+  <!-- Anti-spam -->
+  <p hidden>
+    <label>Ne pas remplir: <input name="bot-field"></label>
+  </p>
 
-    </main>
+  <div class="form-group">
+    <label>Votre nom</label>
+    <input type="text" name="name" placeholder="Entrez votre nom" required>
+  </div>
+
+  <div class="row">
+    <div class="form-group">
+      <label>Votre email</label>
+      <input type="email" name="email" placeholder="Entrez votre email" required>
+    </div>
+
+    <div class="form-group">
+      <label>Service souhaité</label>
+      <select name="sujet" required style="color: black; font-weight: bold;">
+        <option value="">Sélectionnez un service</option>
+        <option>Développement Web</option>
+        <option>Design Graphique</option>
+        <option>Maintenance</option>
+        <option>Communication et RP</option>
+        <option>Assistance en Informatique</option>
+        <option>Formation</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label>Votre message</label>
+    <textarea name="message" placeholder="Décrivez votre besoin..." required></textarea>
+  </div>
+
+  <button class="send-btn" type="submit">
+    <i class="fas fa-paper-plane"></i>Envoyer le message
+  </button>
+
+  <p id="successMessage" style="display:none; color:white; background:rgba(69, 239, 69, 0.781); padding:10px; border-radius:8px; margin:10px auto; text-align: center; width: 50%;">
+  </p>
+</form>
+
+  </div>
+
+</section>
+
+      <!-- CONTACT -->
+<section id="contact" class="contact">
+  <img src="./../assets/images/galerie/com...png" alt="" width="150px" style="border-radius: 10px;">
+  <p>Besoin d'une assistance immédiate ?
+    <br>Notre équipe est disponible pour vous aider</p><br>
+  <a class="btn" href="tel:+243822443903" target="_blank" style="color: white; text-decoration: 0;">
+  Appeler maintenant 
+  </a>
+</section><br>
+<hr>
     
-    <script src="./../js/contact.js"></script>
+<footer class="footer">
+
+  <div class="footer-top">
+    <div class="footer-container">
+
+      <!-- LOGO + TEXTE -->
+      <div class="footer-box">
+        <h2 class="logo">MS <span>Services</span></h2>
+        <p>
+          MS Services est une structure spécialisée dans les solutions technologiques innovantes.
+          Nous transformons vos idées en solutions digitales puissantes et efficaces.
+        </p>
+
+        <div class="footer-features">
+          <div><i class="fas fa-code"></i><span>Innovation</span></div>
+          <div><i class="fas fa-shield-alt"></i><span>Sécurité</span></div>
+          <div><i class="fas fa-rocket"></i><span>Performance</span></div>
+          <div><i class="fas fa-headset"></i><span>Support</span></div>
+        </div>
+      </div>
+
+      <!-- LIENS -->
+      <div class="footer-box">
+        <h3>Liens rapides</h3>
+        <ul>
+          <li><a href="#">Accueil</a></li>         
+          <li><a href="./services.html">Services</a></li>
+          <li><a href="./apropos.html">À propos</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- SERVICES -->
+      <div class="footer-box">
+        <h3>Nos Services</h3>
+        <ul>
+          <li>Développement Web</li>
+          <li>Maintenance</li>
+          <li>Communication et Rélations publiques</li>
+          <li>Design Graphique</li>
+          <li>Assistance en Informatique</li>
+          <li>Conseil & Accompagnement</li>
+        </ul>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="footer-box">
+        <h3>Contactez-nous</h3>
+        <p><i class="fas fa-envelope"></i> maduaseradju@gmail.com</p>
+        <p><i class="fas fa-phone"></i> +243 822 443 903</p>
+        <p><i class="fas fa-map-marker-alt"></i> Goma, RDC</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SOCIAL + NEWSLETTER -->
+  <div class="footer-middle">
+    <div class="footer-container">
+
+      <!-- SOCIAL -->
+      <div class="social-box">
+        <h3>Suivez-nous</h3>
+
+        <div class="social-icons">
+          <a href="https://www.facebook.com/me/"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="www.linkedin.com/in/madua-seradju-a800063a5"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://x.com/m_madua"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+
+        <p>Restez connectés pour découvrir nos actualités et nouveautés.</p>
+      </div>
+
+      <!-- NEWSLETTER -->
+      <div class="newsletter-box">
+        <h3>Abonnez-vous à notre newsletter</h3>
+        <p>Recevez nos dernières nouvelles et offres exclusives.</p>
+
+        <div class="newsletter-form">
+          <input type="email" placeholder="Votre adresse e-mail">
+          <button>S'abonner</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="footer-bottom">
+    <p>© 2026 MS Services - Tous droits réservés</p>
+  </div>
+
+</footer>
+
+    
+    <script src="./../js/script.js"></script>
+
+<!-- JS ANIMATION -->
+ <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+
+<script src="./../js/contact.js"></script>
 </body>
 </html>
-
-<Script>    
-const toggle = document.getElementById('icons');
-const navl = document.getElementById('navLinks');
-
-toggle.addEventListener("click", () => {
-
-    navl.classList.toggle("active");
-});
-</Script>
 
 

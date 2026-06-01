@@ -1,0 +1,33 @@
+
+@media (max-width : 350px) {
+  .hero {
+    height: 40vh;
+  }
+}
+
+@media (max-width : 270px) {
+  .hero {
+    height: 45vh;
+  }
+}
+
+@media (max-width : 250px) {
+  .hero {
+    height: 40vh;
+  }
+}
+
+.service-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    border: #2563eb 4px solid;
+    font-size: 22px;
+    margin: 10px auto;
+    color: #2563eb;
+    margin-top: 0;
+}
+

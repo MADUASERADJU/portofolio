@@ -1,0 +1,24 @@
+
+@media (max-width : 750px) {
+  .hero {
+    height: 85vh;
+  }
+}
+
+@media (max-width : 350px) {
+  .hero {
+    height: 70vh;
+  }
+}
+
+@media (max-width : 270px) {
+  .hero {
+    height: 72vh;
+  }
+}
+
+@media (max-width : 250px) {
+  .hero {
+    height: 80vh;
+  }
+}

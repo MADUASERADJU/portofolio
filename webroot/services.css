@@ -1,22 +1,60 @@
-#serv {
+
+.hero {
+  text-align: center;
+  /* padding: 50px 20px; */
+  flex-direction: column;
+}
+
+.hero p {
+  margin-top: 10px;
+  color: #b0b8d0;
+}
+
+/* ================= SERVICES ================= */
+.services {
+  /* height: 100vh; */
+  align-items: center;
+  justify-content: space-around;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: #11163a;
+  padding: 30px;
+  border-radius: 10px;
+  transition: 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  background: #1e3a8a;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  
+  .services{
+    margin-top: -20px;
+    background: linear-gradient(to right, #0a0f20);
+  }
+
+  .hero {
+    flex-direction: column;
     text-align: center;
-    align-items: center;
-    margin: 25px auto;
-    width: 80%;
-}
+    height: 2rem
+  }
 
-ol {
-    background: gray;
-    padding: 2rem 3rem;
-    border-radius: 10px;
-    border: 2px solid blue; 
-}
+  .hero h1 {
+    font-size: 35px;
+  }
 
-ol li {
-    font-weight: bold;
-    margin-top: 0.4rem;
-}
-
-p #bod{
-    color:rgb(23, 20, 20);
+  .cards {
+    grid-template-columns: 1fr;
+  }
 }

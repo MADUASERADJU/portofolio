@@ -1,83 +1,210 @@
 
-#contact {
-    display: flex;
+.hero {
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: space-evenly;
     text-align: center;
-    align-items: center;
-    padding: auto;
-    margin-bottom: 25px;
 }
 
-#contact h1{
-    color: rgb(10, 5, 74);   
-    text-shadow: 6px 1px 20px 3px black;
+.card:hover {
+  transform: none !important;
 }
 
-#contact #hero{
-    font-weight: bold;
-    font-size: 1.1rem;
+.card:hover {
+  background: transparent !important;
+  border: 2px solid rgb(34, 34, 75);
 }
 
-.dispo{
-    display: flex;
-    margin-bottom: 10px;
-    width: 95%;
-    gap: 2rem;
+/* LAYOUT */
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  padding: 40px 50px;
 }
 
-.dispo .info{
-    background :rgba(0, 0, 0, 0.735);
-    border-radius: 10px;
-    width: 40%;
-    padding: 1rem;
-    gap: 5rem;
-    color: beige;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
+/* LEFT */
+.contact-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-.dispo .info p{
-    font-weight: bold;
+/* INFOS */
+.info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0;
+  color: #b0b8d0;
 }
 
-.dispo .formulaire{
-    background :rgba(0, 0, 0, 0.735);
-    border-radius: 10px;
-    padding: 1rem;
+.info i {
+  color: #1e90ff;
 }
 
-.formulaire form input {
-    padding: 0.5rem;
-    width: 30%;
-    border-radius: 10px;
-    font-size: 1rem;
-    background :darkgray;
+/* FORM */
+.contact-form-box input,
+.contact-form-box textarea,
+.contact-form-box select {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #2a3566;
+  border-radius: 8px;
+  color: white;
 }
 
-.formulaire form textarea {
-    padding: 1rem;
-    border-radius: 10px;
-    font-size: 1rem;
-    background: darkgray;
+.form-group {
+  margin-bottom: 15px;
 }
 
-.formulaire button{
-    padding: 0.5rem;
-    width: 50%;
-    border-radius: 10px;
-    font-size: 1rem;
-    background: rgb(10, 5, 74);
-    color: white;
-    cursor: pointer;
-    margin-top: 20px;
+.row {
+  display: flex;
+  gap: 15px;
 }
 
-.formulaire button:hover{
-    background: white;
-    color: black;
-    transform: scale(1);
-    box-shadow: 6px 1px 20px 5px white;
+textarea {
+  min-height: 120px;
 }
 
+/* BUTTON */
+.send-btn {
+  width: 100%;
+  padding: 14px;
+  background:#1e90ff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
 
+/* WHATSAPP */
+.whatsapp-btn {
+  display: block;
+  margin-top: 15px;
+  padding: 12px;
+  background: #25d366;
+  text-align: center;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+}
 
+/* ===================== RESPONSIVE ================*/
+@media (max-width: 768px) {
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 350px) {
+  
+  /* ======= LAYOUT ========*/
+.contact-wrapper {
+  gap: 10px;
+  padding: 10px;
+}
+
+/*======= LEFT =======*/
+.contact-left {
+  gap: 10px;
+}
+
+.contact-left h2{
+  font-size: 13px;
+}
+
+.contact-left p{
+  margin-top: 5px;
+  font-size: 11px;
+}
+
+/*===== INFOS ======*/
+.info {
+  gap: 10px;
+  margin: 7px 0;
+}
+
+.info {
+  font-size: 11px;
+}
+
+/* WHATSAPP */
+.whatsapp-btn {
+  
+  padding: 10px;
+  font-size: 12px;
+}
+
+/*=============== FORM ==========*/
+.contact-form-box input,
+.contact-form-box textarea,
+.contact-form-box select {
+  padding: 8px;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+.row {
+  gap: 10px;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+/* BUTTON */
+.send-btn {
+  padding: 10px;
+  font-size: 12px;
+}
+
+.contact-form-box h2 {
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.contact-form-box label {
+  font-size: 12px;
+}
+/* =========== HERO ============== */
+.hero {
+    padding: 10px 5px;
+    height: 50vh;
+  }
+
+}
+
+/* =================================================== */
+#toastBox {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.8);
+  
+  background: #00c851;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  
+  opacity: 0;
+  pointer-events: none;
+  
+  transition: all 0.3s ease;
+  z-index: 9999;
+}
+
+/* Quand visible */
+#toastBox.show {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
